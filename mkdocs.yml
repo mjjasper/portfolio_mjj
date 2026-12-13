@@ -1,6 +1,7 @@
 site_name: Writing Portfolio for Michael Jasper
 theme:
   name: shadcn
+  favicon: images/favicon.ico
   show_title: true
   features:
     - navigation.sections     # renders top-level groups as expanded section headers
