@@ -20,9 +20,9 @@ theme:
       alternate_style: true
 nav:
   - Home: index.md
-  - Docs-as-Code Sites: docs_as_code.md
-  - Documentation Websites: docsite.md
-  - Automation Manual and Release Notes: sa_manual.md
-  - Process Video: widget_video.md
-  - Quick Reference: skype_quickref.md
+  - Documentation Sites - MadCap Flare, JS, HTML, PDF: docsite.md
+  - Docs-as-Code Sites - MkDocs, GitHub, VS Code: docs_as_code.md
+  - Automation Docs - Flare, HTML, PDF: sa_manual.md
+  - Process Video - Captivate and HTML: widget_video.md
+  - Quick Reference - Word and PDF: skype_quickref.md
 
