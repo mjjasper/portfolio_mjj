@@ -4,11 +4,11 @@ I've created complex online documentation sites with MadCap Flare, HTML, MkDocs 
 The doc sites I've created and updated with my team docs have greatly reduced Support calls while increasing site traffic month-over-month.
 ## Writing Projects
 For more about my projects, see the following pages:    
-- [Documentation Sites - MadCap Flare, JS, HTML, PDF](docsite.md)  
-- [Docs-as-Code Sites - MkDocs, GitHub, VS Code](docs_as_code.md)  
-- [Automation Docs - Flare, HTML, PDF](sa_manual.md)    
-- [Process Video - Captivate and HTML](widget_video.md)   
-- [Quick Reference - Word and PDF](skype_quickref.md)  
+- [Documentation Sites](docsite.md)  
+- [Docs-as-Code Sites](docs_as_code.md)  
+- [Automation Docs](sa_manual.md)    
+- [Process Video](widget_video.md)   
+- [Quick Reference](skype_quickref.md)  
 ## Resume and LinkedIn
 For more about me, see the following external links:   
 - [My Resume (PDF)](https://michaeljasper.net/wp-content/uploads/2026/09/mike_jasper_resume_2026.pdf)   
