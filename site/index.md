@@ -1,7 +1,8 @@
 # Writing Portfolio: Mike Jasper
+
 This site contains writing samples, projects, and excerpts from various documentation projects by Mike Jasper.  
 I've created complex online documentation sites with MadCap Flare, HTML, MkDocs with GitHub pages. I've also written and updated technical docs for software administrators and users.  
-The doc sites I've created and updated with my team docs have greatly reduced Support calls while increasing site traffic month-over-month.
+The doc sites, manuals, and other documents that I've created and updated with my team significantly reduced Support calls while increasing site traffic to the sites each month.
 ## Writing Projects
 For more about my projects, see the following pages:    
 - [Documentation Sites](docsite.md)  
