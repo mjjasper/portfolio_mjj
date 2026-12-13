@@ -1,10 +1,9 @@
 # Documentation Websites: MadCap Flare, JS, HTML
 
-In early 2026, I led my documentation team at ScienceLogic through a complete overhaul of our documentation sites, reorganizing them by our five main products. The end result was five new docs sites, all linked together at [docs.sciencelogic.com](https://docs.sciencelogic.com):
+In early 2026, I led my documentation team at ScienceLogic through a complete overhaul of our documentation sites, reorganizing them by our five main products.  
+The end result was five new docs sites, all linked together at [docs.sciencelogic.com](https://docs.sciencelogic.com):
 
-<video autoplay muted loop playsinline controls width="100%">
-  <source src="videos/skylar_one_tour.mp4" type="video/mp4">
-</video>
+![Tour of the new docs sites for ScienceLogic](images/skylar_one_tour.gif)
 
 ## SkyeDocs AI Search  
 The new sites all sport a spiffy green button for our AI-powered search agent that I helped develop with two co-workers.
