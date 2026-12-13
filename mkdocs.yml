@@ -2,7 +2,6 @@ site_name: Writing Portfolio for Michael Jasper
 theme:
   name: shadcn
   show_title: true
-  show_stargazers: false
   favicon: images/favicon.ico
 nav:
   - Writing Portfolio: index.md
