@@ -1,11 +1,9 @@
 site_name: Writing Portfolio for Michael Jasper
-site_url: https://mjjasper.github.io/portfolio_mjj/
-site_author: Mike Jasper
 theme:
   name: shadcn
+  show_title: true
+  show_stargazers: false
   favicon: images/favicon.ico
-  - toc:
-      permalink: "#"
 nav:
   - Writing Portfolio: index.md
   - Documentation Sites: docsite.md
@@ -13,4 +11,3 @@ nav:
   - Automation Docs: sa_manual.md
   - Process Video: widget_video.md
   - Quick Reference: skype_quickref.md
-
