@@ -1,6 +1,6 @@
 site_name: Writing Portfolio for Michael Jasper
 theme:
-  name: material
+  name: shadcn
   features:
     - navigation.sections     # renders top-level groups as expanded section headers
     - navigation.expand       # expands all groups by default
