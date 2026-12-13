@@ -17,8 +17,6 @@ theme:
   - footnotes
   - toc:
       permalink: "#"
-  - pymdownx.tabbed:
-      alternate_style: true
 nav:
   - Writing Portfolio: index.md
   - Documentation Sites: docsite.md
