@@ -2,13 +2,6 @@ site_name: Writing Portfolio for Michael Jasper
 theme:
   name: shadcn
   show_title: true
-  nav:
-  - Home: index.md
-  - Docs-as-Code sites: docs_as_code.md
-  - Docs Websites: docsite.md
-  - Automation Manual: sa_manual.md
-  - Procedure Video: widget_video.md
-  - Quick Reference: skype_quickref.md
   features:
     - navigation.sections     # renders top-level groups as expanded section headers
     - navigation.expand       # expands all groups by default
@@ -24,8 +17,11 @@ theme:
       permalink: true
   - pymdownx.tabbed:
       alternate_style: true
-  nav:
+nav:
   - Home: index.md
-
-
+  - Docs-as-Code sites: docs_as_code.md
+  - Docs Websites: docsite.md
+  - Automation Manual: sa_manual.md
+  - Procedure Video: widget_video.md
+  - Quick Reference: skype_quickref.md
 
