@@ -2,11 +2,11 @@
 
 This site contains writing samples, projects, and excerpts from various documentation projects by Mike Jasper.
 
-External links:  
+External links: 
 * [My Resume (PDF)](https://michaeljasper.net/wp-content/uploads/2026/09/mike_jasper_resume_2026.pdf)   
 * [My LinkedIn page](https://www.linkedin.com/in/mikejasper/) 
 
-Projects:  
+Projects: 
 * docs.sciencelogic.com. This page (and the five new product sites) is my baby, though I didn’t create it. Using MadCap Flare, I was able to revamp the organization of the site, improve the CSS (cascading style sheets) to make the font bigger and easier to read, and add some handy drop-downs using some snippets of JavaScript. I also worked with one of our stellar interns to make the site “responsive”, so it displays nicely on all screens, from phones to tablets to monitors.    
   * To see the progress my teammates and I have made at the site, check out an older version of the site: https://docs.sciencelogic.com/archived/8-4-0/.  
    * The new sites all sport a spiffy green button for our AI-powered search agent that I helped develop with two co-workers. The AI agent is a Microsoft Copilot Studio creation, and it runs on the latest Claude. It does a really good job of searching ONLY our docs sites and nowhere else.  

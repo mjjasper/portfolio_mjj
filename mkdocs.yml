@@ -1,11 +1,22 @@
 site_name: Writing Portfolio for Michael Jasper
 theme:
   name: shadcn
+  show_title: true
   features:
     - navigation.sections     # renders top-level groups as expanded section headers
     - navigation.expand       # expands all groups by default
     - navigation.indexes      # lets a group's index.md act as the group's landing page
     - navigation.path         # breadcrumbs above the page title
+  markdown_extensions:
+  - admonition
+  - attr_list
+  - fenced_code
+  - codehilite
+  - footnotes
+  - toc:
+      permalink: true
+  - pymdownx.tabbed:
+      alternate_style: true
   nav:
   - Home: index.md
 
