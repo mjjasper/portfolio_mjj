@@ -1,13 +1,11 @@
 site_name: Writing Portfolio for Michael Jasper
 theme:
-  name: shadcn
+  name: null
+  custom_dir: 'cinder'
   favicon: images/favicon.ico
   show_title: true
   features:
-    - navigation.sections     # renders top-level groups as expanded section headers
-    - navigation.expand       # expands all groups by default
     - navigation.indexes      # lets a group's index.md act as the group's landing page
-    - navigation.path         # breadcrumbs above the page title
   markdown_extensions:
   - admonition
   - attr_list
@@ -15,14 +13,14 @@ theme:
   - codehilite
   - footnotes
   - toc:
-      permalink: true
+      permalink: "#"
   - pymdownx.tabbed:
       alternate_style: true
 nav:
-  - Home: index.md
-  - Documentation Sites - MadCap Flare, JS, HTML, PDF: docsite.md
-  - Docs-as-Code Sites - MkDocs, GitHub, VS Code: docs_as_code.md
-  - Automation Docs - Flare, HTML, PDF: sa_manual.md
-  - Process Video - Captivate and HTML: widget_video.md
-  - Quick Reference - Word and PDF: skype_quickref.md
+  - Writing Portfolio: index.md
+  - Documentation Sites: docsite.md
+  - Docs-as-Code Sites: docs_as_code.md
+  - Automation Docs: sa_manual.md
+  - Process Video: widget_video.md
+  - Quick Reference: skype_quickref.md
 
