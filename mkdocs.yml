@@ -6,7 +6,6 @@ theme:
   name: null
   custom_dir: 'cinder'
   favicon: images/favicon.ico
-  show_title: true
   features:
     - navigation.indexes      # lets a group's index.md act as the group's landing page
   markdown_extensions:

@@ -1,3 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+         <loc>https://mjjasper.github.io/portfolio_mjj/</loc>
+         <lastmod>2026-12-13</lastmod>
+    </url>
+    <url>
+         <loc>https://mjjasper.github.io/portfolio_mjj/docs_as_code/</loc>
+         <lastmod>2026-12-13</lastmod>
+    </url>
+    <url>
+         <loc>https://mjjasper.github.io/portfolio_mjj/docsite/</loc>
+         <lastmod>2026-12-13</lastmod>
+    </url>
+    <url>
+         <loc>https://mjjasper.github.io/portfolio_mjj/s1_intro_manual/</loc>
+         <lastmod>2026-12-13</lastmod>
+    </url>
+    <url>
+         <loc>https://mjjasper.github.io/portfolio_mjj/sa_manual/</loc>
+         <lastmod>2026-12-13</lastmod>
+    </url>
+    <url>
+         <loc>https://mjjasper.github.io/portfolio_mjj/skype_quickref/</loc>
+         <lastmod>2026-12-13</lastmod>
+    </url>
+    <url>
+         <loc>https://mjjasper.github.io/portfolio_mjj/widget_video/</loc>
+         <lastmod>2026-12-13</lastmod>
+    </url>
 </urlset>
