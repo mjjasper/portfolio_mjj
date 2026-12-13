@@ -2,6 +2,7 @@
 
 This site contains writing samples, projects, and excerpts from various documentation projects by Mike Jasper.
 
+External links:  
 * [My Resume (PDF)](https://michaeljasper.net/wp-content/uploads/2026/09/mike_jasper_resume_2026.pdf) 
 * [My LinkedIn page](https://www.linkedin.com/in/mikejasper/) 
 
