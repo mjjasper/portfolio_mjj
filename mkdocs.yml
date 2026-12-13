@@ -19,9 +19,9 @@ theme:
       alternate_style: true
 nav:
   - Home: index.md
-  - Docs-as-Code sites: docs_as_code.md
-  - Docs Websites: docsite.md
-  - Automation Manual: sa_manual.md
-  - Procedure Video: widget_video.md
+  - Docs-as-Code Sites: docs_as_code.md
+  - Documentation Websites: docsite.md
+  - Automation Manual and Release Notes: sa_manual.md
+  - Process Video: widget_video.md
   - Quick Reference: skype_quickref.md
 

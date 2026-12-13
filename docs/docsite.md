@@ -1,4 +1,4 @@
-# Documentation Sites (MadCap Flare, JS, HTML)
+# Documentation Webites: MadCap Flare, JS, HTML
 
 docs.sciencelogic.com.   
 

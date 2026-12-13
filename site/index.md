@@ -8,12 +8,12 @@ The doc sites I've created and updated with my team docs have greatly reduced Su
 
 ## Writing Projects
 For more about my projects, see the following pages here:    
-- [Documentation Sites: MadCap Flare, JS, HTML](docsite.md) 
-- [Docs-as-Code Sites: MkDocs, GitHub, VS Code](docs_as_code.md)
-- [Skylar Automation manual and release notes: HTML and PDF](sa_manual.md)  
-- [Introduction to Skylar One: HTML and PDF](sl1_intro_manual.md)   
-- [Process Video: Captivate and HTML](widget_video.md)  
-- [Quick Reference for Beginners: PDF](skype_quickref.md)
+- [Documentation Sites: MadCap Flare, JS, HTML](docsite.md)  
+- [Docs-as-Code Sites: MkDocs, GitHub, VS Code](docs_as_code.md)  
+- [Skylar Automation manual and release notes: HTML and PDF](sa_manual.md)    
+- [Introduction to Skylar One: HTML and PDF](s1_intro_manual.md)    
+- [Process Video: Captivate and HTML](widget_video.md)   
+- [Quick Reference for Beginners: PDF](skype_quickref.md)  
 
 ## Resume and LinkedIn
 For more about me, see the following external links:   
