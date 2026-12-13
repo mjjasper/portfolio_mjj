@@ -1,4 +1,7 @@
 site_name: Writing Portfolio for Michael Jasper
+site_url: https://mjjasper.github.io/portfolio_mjj/
+site_author: Mike Jasper
+site_description: "Writing samples, projects, and excerpts from various documentation projects by Mike Jasper.
 theme:
   name: null
   custom_dir: 'cinder'
