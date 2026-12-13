@@ -1,18 +1,9 @@
 site_name: Writing Portfolio for Michael Jasper
 site_url: https://mjjasper.github.io/portfolio_mjj/
 site_author: Mike Jasper
-site_description: "Writing samples, projects, and excerpts from various documentation projects by Mike Jasper"
 theme:
   name: shadcn
   favicon: images/favicon.ico
-  features:
-    - navigation.indexes      # lets a group's index.md act as the group's landing page
-  markdown_extensions:
-  - admonition
-  - attr_list
-  - fenced_code
-  - codehilite
-  - footnotes
   - toc:
       permalink: "#"
 nav:
