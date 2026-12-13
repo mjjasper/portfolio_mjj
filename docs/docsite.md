@@ -2,9 +2,11 @@
 
 docs.sciencelogic.com.
 
-## Sample Screenshot: Intro to SL1 Docs Page
+## Sample Video: Intro to SL1 Docs Page
 
-ADD IMAGE  
+<video controls width="100%">
+  <source src="../videos/skylar_one_tour.mp4" type="video/mp4">
+</video>
 
 This page (and the five new product sites) is my baby, though I didn’t create it. Using MadCap Flare, I was able to revamp the organization of the site, improve the CSS (cascading style sheets) to make the font bigger and easier to read, and add some handy drop-downs using some snippets of JavaScript.  
 
