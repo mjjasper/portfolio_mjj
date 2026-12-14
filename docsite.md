@@ -5,15 +5,7 @@ The end result was five new docs sites, all linked together at [docs.sciencelogi
 
 ![Tour of the new docs sites for ScienceLogic](images/skylar_one_tour.gif)
 
-## SkyeDocs AI Search  
-The new sites all sport a spiffy green button for our AI-powered search agent that I helped develop with two co-workers.
-
-![SkyeDocs AI search agent](images/skyedocs.png)  
-
- The AI agent is a Microsoft Copilot Studio creation, and it runs on the latest Claude. It does a really good job of searching ONLY our docs sites and nowhere else.
-
-## The Previous Version
-
+## The Previous Version  
 To see the progress my teammates and I have made at the site, check out an older version of the site: https://docs.sciencelogic.com/archived/8-4-0/.
 
 ![Old docs site, from version 8.4.0.](images/old_sl1.png)  
