@@ -3,6 +3,7 @@ theme:
   name: shadcn
   show_title: true
   favicon: images/favicon.ico
+  hide_source_files: true
 nav:
   - Writing Portfolio - Mike Jasper: index.md
   - Documentation Sites: docsite.md
