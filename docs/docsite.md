@@ -11,7 +11,7 @@ Also, the release notes were in their own site, separate from the manuals and ot
 
 This version also has drop-downs so you can access older versions of the docs and jump to the docs for another product. I also added a "Docs Home" button to take users back to the main landing page.
 
-We also added a pretty slick [AI Search Agent](docs/ai_agent.md).
+We also added a pretty slick [AI Search Agent](ai_agent.md).
 
 ## The Previous Version  
 
