@@ -6,7 +6,11 @@ The end result was five new docs sites, all linked together at [docs.sciencelogi
 ![Tour of the new docs sites for ScienceLogic](images/skylar_one_tour.gif)
 
 ## The Previous Version  
-To see the progress my teammates and I have made at the site, check out an older version of the site: https://docs.sciencelogic.com/archived/8-4-0/.
+Older versions of the site were focused on just one main product, with the smaller products incorporated into that site, making them hard to find.
+
+Also, the release notes were in their own site, separate from the manuals and other documents, so the site was hard to navigate. Now, each of the five sites has all of the product-specific docs in the same location, organized by release.
+
+To see the progress my teammates and I have made at the site, check out an [older version of the site](https://docs.sciencelogic.com/archived/8-4-0/): 
 
 ![Old docs site, from version 8.4.0.](images/old_sl1.png)  
 
