@@ -3,12 +3,17 @@
 In early 2026, I led my documentation team at ScienceLogic through a complete overhaul of our documentation sites, reorganizing them by our five main products.  
 The end result was five new docs sites, all linked together at [docs.sciencelogic.com](https://docs.sciencelogic.com):
 
-![Tour of the new docs sites for ScienceLogic](images/skylar_one_tour.gif)
-
-## The Previous Version  
+## The New Version
+![Tour of the new docs sites for ScienceLogic](images/skylar_one_tour.gif)  
 Older versions of the site were focused on just one main product, with the smaller products incorporated into that site, making them hard to find.
 
 Also, the release notes were in their own site, separate from the manuals and other documents, so the site was hard to navigate. Now, each of the five sites has all of the product-specific docs in the same location, organized by release.
+
+This version also has drop-downs so you can access older versions of the docs and jump to the docs for another product. I also added a "Docs Home" button to take users back to the main landing page.
+
+We also added a pretty slick [AI Search Agent](docs/ai_agent.md).
+
+## The Previous Version  
 
 To see the progress my teammates and I have made at the site, check out an [older version of the site](https://docs.sciencelogic.com/archived/8-4-0/): 
 
