@@ -1,4 +1,4 @@
-# Writing Portfolio: Mike Jasper
+# Writing Portfolio - Mike Jasper
 
 This site contains writing samples and excerpts from various documentation projects I've created or worked on recently.  
 
