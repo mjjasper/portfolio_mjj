@@ -1,10 +1,10 @@
-site_name: Writing Portfolio for Michael Jasper
+site_name: Writing Portfolio for Mike Jasper
 theme:
   name: shadcn
   show_title: true
   favicon: images/favicon.ico
 nav:
-  - Writing Portfolio: index.md
+  - Writing Portfolio for Mike Jasper: index.md
   - Documentation Sites: docsite.md
   - AI Search Agent: ai_agent.md
   - Docs-as-Code Sites: docs_as_code.md

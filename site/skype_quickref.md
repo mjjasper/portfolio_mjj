@@ -1,10 +1,7 @@
 # Quick Reference for Beginners: PDF
-
 I've always liked writing for new or inexperienced users who might not be well-versed in technology. I realize this project is a bit old, but it was a fun one to put together.
-
 ## Sample Screenshot
-
-![A process from the Skype Quickreference](images\skype_quickref.png)
+![A process from the Skype Quick Reference](images\skype_quickref.png)
 
 This quick reference was made for an architectural company named Arup, for users who didn't use video conferencing software like Skype (which later morphed into Microsoft Teams).  
 

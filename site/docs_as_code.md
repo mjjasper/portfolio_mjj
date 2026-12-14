@@ -9,8 +9,6 @@ And as a result, I created these two documentation sites.
 ## [UnWrecked Press: The Publishing Process](https://mjjasper.github.io/pub_processes/) 
 ![The UnWrecked Press Pub site](images/uwp_site.png) 
 
-<a href="https://mjjasper.github.io/pub_processes/n" target="_blank" rel="noopener">UnWrecked Press: The Publishing Process</a>
-
-- This site is a how-to guide for maintaining the various books for UnWrecked Press, my micro-press for fiction.  
+- <a href="https://mjjasper.github.io/pub_processes/" target="_blank" rel="noopener">The Publishing Process</a> site is a how-to guide for maintaining the various books for UnWrecked Press, my micro-press for fiction.  
 - Because the processes and requirements are constantly changing in the world of indie publishing, I needed a site that could handle the continual updates.  
 - I set up this site with MkDocs, with the "Material" theme, and I used VS Code and GitHub Pages as well. Please note that this site is still a work in progress.   
