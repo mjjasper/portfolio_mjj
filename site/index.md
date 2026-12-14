@@ -5,7 +5,8 @@ I've created complex online documentation sites with MadCap Flare, HTML, MkDocs 
 The doc sites, manuals, and other documents that I've created and updated with my team significantly reduced Support calls while increasing site traffic to the sites each month.
 ## Writing Projects
 For more about my projects, see the following pages:    
-- [Documentation Sites](docsite.md)  
+- [Documentation Sites](docsite.md) 
+- [AI Search Agent](ai_agent.md) 
 - [Docs-as-Code Sites](docs_as_code.md)  
 - [Automation Docs](sa_manual.md)    
 - [Process Video](widget_video.md)   

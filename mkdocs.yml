@@ -6,6 +6,7 @@ theme:
 nav:
   - Writing Portfolio: index.md
   - Documentation Sites: docsite.md
+  - AI Search Agent: ai_agent.md
   - Docs-as-Code Sites: docs_as_code.md
   - Automation Docs: sa_manual.md
   - Process Video: widget_video.md

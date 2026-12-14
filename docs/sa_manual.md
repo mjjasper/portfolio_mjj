@@ -4,7 +4,9 @@ Skylar Automation is a powerful “middleware” software product that lets you 
 
 ## Sample Screenshot
 
-IMAGE
+![Skylar Automations docs](images/sa_release_notes.png)
 
 ## Tools Used
-I used MadCap Flare for this work. I also used Skylar Automation to create and test integrations between Skylar One and Skylar Advisor, Skylar Compliance, and multiple third-party applications like ServiceNow. 
+After breaking this entire project out of our older, bigger, much slower project, I created an all-new project focused on Skylar Automation and all the SyncPacks you can use to integrate with other applications. I used MadCap Flare for this work. 
+
+I also used Skylar Automation to create and test integrations between Skylar One and Skylar Advisor, Skylar Compliance, and multiple third-party applications like ServiceNow. 
