@@ -2,7 +2,7 @@
 
 This site contains writing samples and excerpts from various documentation projects I've created or worked on recently.  
 
-I've created complex online documentation sites with MadCap Flare, HTML, MkDocs with GitHub pages. I've also written and updated technical docs for software administrators and users.
+I've created complex online documentation sites with MadCap Flare, HTML, MkDocs with GitHub pages. I've also written and updated technical docs for software administrators and users.  
 ## Writing Projects
 For more about my projects, see the following pages:    
 - [Documentation Sites](docsite.md)  
