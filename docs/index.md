@@ -13,6 +13,7 @@ For more about my projects, see the following pages:
 - [Quick Reference Doc](skype_quickref.md)
 ## Resume and LinkedIn
 For more about me, see the following external links:   
-- [My Resume (PDF)](https://michaeljasper.net/wp-content/uploads/2026/09/mike_jasper_resume_2026.pdf)   
-- [My LinkedIn page](https://www.linkedin.com/in/mikejasper/)  
-- [My Non-Fiction page](https://michaeljasper.net/samples/) at my website
+
+- <a href="https://michaeljasper.net/wp-content/uploads/2026/09/mike_jasper_resume_2026.pdf" target="_blank" rel="noopener">My Resume (PDF)</a>  
+- <a href="https://www.linkedin.com/in/mikejasper/" target="_blank" rel="noopener">My LinkedIn page</a> 
+- <a href="https://michaeljasper.net/samples/" target="_blank" rel="noopener">My Non-Fiction page at my website</a>

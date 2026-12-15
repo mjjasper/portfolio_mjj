@@ -10,5 +10,8 @@ And as a result, I created these two documentation sites.
 ![The UnWrecked Press Pub site](images/uwp_site.png) 
 
 - <a href="https://mjjasper.github.io/pub_processes/" target="_blank" rel="noopener">The Publishing Process</a> site is a how-to guide for maintaining the various books for UnWrecked Press, my micro-press for fiction.  
-- Because the processes and requirements are constantly changing in the world of indie publishing, I needed a site that could handle the continual updates. I also needed a site that would serve as the "source of truth" (currently I have steps jotted down in about a dozen files, stickie notes, and a couple phone apps!). 
-- I set up this site with MkDocs, with the "Material" theme, and I used VS Code and GitHub Pages as well. Please note that this site is still a work in progress.   
+- Because the processes and requirements are constantly changing in the world of indie publishing, I needed a site where I could add the ongoing updates without much hassle. 
+- I also needed a site that would serve as the "source of truth" (currently I have steps jotted down in about a dozen files, stickie notes, and a couple phone apps!).
+
+### Tools Used
+I set up this site with MkDocs, with the "Material" theme, and I used VS Code and GitHub Pages as well. Please note that this site is still a work in progress.   

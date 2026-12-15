@@ -1,7 +1,8 @@
 # Documentation Websites: MadCap Flare, JS, HTML
 
 In early 2026, I led my documentation team at ScienceLogic through a complete overhaul of our documentation sites, reorganizing them by our five main products.  
-The end result was five new docs sites, all linked together at [docs.sciencelogic.com](https://docs.sciencelogic.com).
+
+The end result was five new docs sites in one, all linked together at <a href="https://docs.sciencelogic.com" target="_blank" rel="noopener">docs.sciencelogic.com</a>.
 
 ## The New Version
 ![Tour of the new docs sites for ScienceLogic](images/skylar_one_tour.gif)  
@@ -15,9 +16,9 @@ We also added a pretty slick [AI Search Agent](ai_agent.md).
 
 ## The Previous Version  
 
-To see the progress my teammates and I have made at the site, check out an [older version of the site](https://docs.sciencelogic.com/archived/8-4-0/): 
+To see the progress my teammates and I have made at the site, check out an <a href="https://docs.sciencelogic.com/skylar_automation" target="_blank" rel="noopener">older version of the site</a>:
 
-![Old docs site, from version 8.4.0.](images/old_sl1.png)  
+<a href="https://docs.sciencelogic.com/skylar_automation" target="_blank" rel="noopener">![Old docs site, from version 8.4.0.](images/old_sl1.png)</a>  
 
 ## Tools Used
 I used the latest release of MadCap Flare for all five sites to revamp the organization of the site.  
