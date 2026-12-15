@@ -1,6 +1,7 @@
 # Process Video: Captivate and HTML
-This video is called "Creating a Zebrium Timeline Widget in SL1". It covers how to connect our different applications together so they can sync data, using access tokens and deployments IDs.
+This video covers how to create a dashboard widget to track your progress in the ScienceLogic application formerly known as SL1 (now Skylar One). The video covers how to connect our different applications together so they can sync data, using access tokens and deployments IDs from different sources.
 ## Watch the Video  
+[Creating a Zebrium Timeline Widget in SL1](https://www.youtube.com/embed/rY5FOjqfS-s)
 
 <iframe width="100%" height="450"
   src="https://www.youtube.com/embed/rY5FOjqfS-s"
@@ -11,6 +12,6 @@ This video is called "Creating a Zebrium Timeline Widget in SL1". It covers how 
 </iframe>
 
 ## Tools Used
-I used Captivate to record the demo of how to create a nifty widget that gathers data from our AI tool, Zebrium (now called Skylar Automated RCA) and displays the results in an interactive dashboard in SL1.  
+I used Captivate to record the audio and video of the demo, jumping between two different applications, SL1 and Zebrium.  
 
 I also uploaded this video to our docs site at AWS and hosted it at YouTube.
