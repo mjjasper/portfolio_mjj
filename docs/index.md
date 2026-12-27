@@ -15,6 +15,6 @@ For more about my projects, see the following pages:
 ## Resume and LinkedIn
 For more about me, see the following external links:   
 
-- <a href="https://michaeljasper.wordpress.com/wp-content/uploads/2026/12/mike_jasper_resume_2026.pdf" target="_blank" rel="noopener">My Resume (PDF)</a>
+- <a href="https://www.dropbox.com/scl/fi/umlxd4qjkz7t2abp9rqx7/Mike_Jasper_Resume_2026.pdf?rlkey=l5fe2ga04hxoifnbw4k9yhrci&st=yamue2en&dl=0" target="_blank" rel="noopener">My Resume (PDF)</a>
 - <a href="https://www.linkedin.com/in/mikejasper/" target="_blank" rel="noopener">My LinkedIn page</a>
 - <a href="https://michaeljasper.net/samples/" target="_blank" rel="noopener">My Non-Fiction page at my website</a>
